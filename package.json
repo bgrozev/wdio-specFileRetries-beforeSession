@@ -11,10 +11,31 @@
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
-    "@wdio/cli": "^9.20.0",
+    "@wdio/cli": "file:../webdriverio/packages/wdio-cli",
     "@wdio/local-runner": "^9.20.0",
     "@wdio/mocha-framework": "^9.20.0",
     "@wdio/spec-reporter": "^9.20.0",
     "webdriverio": "^9.20.0"
+  },
+  "dependencies": {
+    "@vitest/snapshot": "^4.0.9",
+    "@wdio/config": "file:../webdriverio/packages/wdio-config",
+    "@wdio/globals": "file:../webdriverio/packages/wdio-globals",
+    "@wdio/logger": "file:../webdriverio/packages/wdio-logger",
+    "@wdio/protocols": "file:../webdriverio/packages/wdio-protocols",
+    "@wdio/types": "file:../webdriverio/packages/wdio-types",
+    "@wdio/utils": "file:../webdriverio/packages/wdio-utils",
+    "async-exit-hook": "^2.0.1",
+    "chalk": "^5.6.2",
+    "chokidar": "^4.0.3",
+    "create-wdio": "file:../webdriverio/packages/create-wdio",
+    "dotenv": "^17.2.3",
+    "import-meta-resolve": "^4.2.0",
+    "lodash.flattendeep": "^4.4.0",
+    "lodash.pickby": "^4.6.0",
+    "lodash.union": "^4.6.0",
+    "read-pkg-up": "^10.1.0",
+    "tsx": "^4.20.6",
+    "yargs": "^18.0.0"
   }
 }

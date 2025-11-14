@@ -24,12 +24,14 @@ exports.config = {
         ui: 'bdd',
         timeout: 60000
     },
-//    specFileRetries: 1,
+    //specFileRetries: 1,
 
     beforeSession: function (config, capabilities, specs) {
         console.log('beforeSession hook: Starting WebDriver session');
         console.log('Browser:', capabilities.browserName);
         console.log('Specs to run:', specs);
-        config.specFileRetries = 1;
+        if (specs[0].indexOf('retry') > -1) {
+          config.specFileRetries = 2;
+        }
     }
 }

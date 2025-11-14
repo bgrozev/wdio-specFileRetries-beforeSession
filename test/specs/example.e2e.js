@@ -6,6 +6,6 @@ describe('Sample WebdriverIO Test', () => {
         console.log('Page title:', title)
 
         // This assertion will fail intentionally
-        expect(title).toBe('This will definitely fail')
+        expect(title).toBe('This will definitely fail. Expect no retry')
     })
 })
